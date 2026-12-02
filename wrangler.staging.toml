@@ -23,8 +23,8 @@ name = "rooms"
 class_name = "ChatRoom"
 
 [vars]
-CALLS_APP_ID = "9effffd0c077c1115c7d285e55593a9a"
-TURN_SERVICE_ID = "11cebcf8429b947a48c6894650daa021"
+CALLS_APP_ID = "acc632a15a0fc5e62a3175fb10dd4727"
+TURN_SERVICE_ID = "c40c01f7fa3ba5418f620d5890001799"
 EXPERIMENTAL_SIMULCAST_ENABLED = "true"
 
 [[queues.producers]]
