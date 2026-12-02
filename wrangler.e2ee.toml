@@ -14,8 +14,8 @@ type = "ESModule"
 globs = ["**/*.js"]
 
 [vars]
-CALLS_APP_ID = "5e6ca5ca9db8b1c4bb0c3eadffc180f0"
-TURN_SERVICE_ID = "46711d6c5759085dd70f599f6190ab94"
+CALLS_APP_ID = "acc632a15a0fc5e62a3175fb10dd4727"
+TURN_SERVICE_ID = "c40c01f7fa3ba5418f620d5890001799"
 PUBLIC = "true"
 E2EE_ENABLED = "true"
 
