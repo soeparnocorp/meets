@@ -15,16 +15,16 @@ globs = ["**/*.js"]
 
 [[kv_namespaces]]
 binding = "FEEDBACK_STORAGE"
-id = "301815bba6144355bfda771856ca4614"
-preview_id = "acb3952303514551a17b6fe627fb6953"
+id = "fe0ceed016174c799cbc01fc71d870f3"
+preview_id = "fe0ceed016174c799cbc01fc71d870f3"
 
 [[durable_objects.bindings]]
 name = "rooms"
 class_name = "ChatRoom"
 
 [vars]
-CALLS_APP_ID = "700932c6384d6f4ba19838afa3ab93cd"
-TURN_SERVICE_ID = "53fa66872a8636170428abae9b049193"
+CALLS_APP_ID = "acc632a15a0fc5e62a3175fb10dd4727"
+TURN_SERVICE_ID = "c40c01f7fa3ba5418f620d5890001799"
 EXPERIMENTAL_SIMULCAST_ENABLED = "false"
 
 [[queues.producers]]
@@ -41,7 +41,7 @@ EXPERIMENTAL_SIMULCAST_ENABLED = "false"
 [[d1_databases]]
 binding = "DB" # i.e. available in your Worker on env.DB
 database_name = "orange-meets-db-production"
-database_id = "125a3008-0a8a-4ada-a829-7d2eb2ef15bc"
+database_id = "fe1c4dd4-967c-46da-9522-6921d3455198"
 
 # Indicate that you want the ChatRoom and RateLimiter classes to be callable as Durable Objects.
 [[migrations]]
