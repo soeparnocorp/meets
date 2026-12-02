@@ -9,6 +9,7 @@ compatibility_flags = ["nodejs_compat"]
 
 [vars]
 CALLS_APP_ID = "acc632a15a0fc5e62a3175fb10dd4727"
+TURN_SERVICE_ID = "c40c01f7fa3ba5418f620d5890001799"
 
 # Optional vars
 # OPENAI_MODEL_ENDPOINT = ""
