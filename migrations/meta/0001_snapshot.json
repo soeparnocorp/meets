@@ -2,7 +2,7 @@
 	"version": "6",
 	"dialect": "sqlite",
 	"id": "09e3ebdf-2b4c-466e-9e47-679c8f22b42d",
-	"prevId": "fe0342f9-5cae-44a5-86d3-368c43bf7869",
+	"prevId": "fe1c4dd4-967c-46da-9522-6921d3455198",
 	"tables": {
 		"AnalyticsRefreshes": {
 			"name": "AnalyticsRefreshes",
