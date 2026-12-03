@@ -13,17 +13,17 @@ export const Disclaimer: FC<DisclaimerProps> = ({ className }) => {
 				className
 			)}
 		>
-			Orange Meets is a demo application built using{' '}
-			<a className="underline" href="https://developers.cloudflare.com/calls/">
-				Cloudflare Calls
+			Meets is a demo application built using{' '}
+			<a className="underline" href="https://readtalk.web.id/">
+				READTalk Messenger
 			</a>
 			. To build your own WebRTC application using Cloudflare Calls, get started
 			in the{' '}
 			<a
 				className="underline"
-				href="https://dash.cloudflare.com/?to=/:account/calls"
+				href="https://soeparnocorp.web.id"
 			>
-				Cloudflare Dashboard
+				SOEPARNO Technology
 			</a>
 			.
 		</p>
