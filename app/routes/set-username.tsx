@@ -22,7 +22,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
 export default function SetUsername() {
 	return (
 		<div className="grid h-full gap-4 place-content-center">
-			<h2 className="text-3xl font-bold">READTalk Messenger</h2>
+			<h2 className="text-3xl font-bold">READTalk Meets</h2>
 			<Form className="flex items-end gap-4" method="post">
 				<div className="grid gap-3">
 					<label htmlFor="username">Enter your display name</label>
