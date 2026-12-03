@@ -26,7 +26,7 @@ export const Checkbox: FC<RadixCheckbox.CheckboxProps> = ({
 		)}
 		{...rest}
 	>
-		<RadixCheckbox.Indicator className="text-orange-700 dark:text-orange-400">
+		<RadixCheckbox.Indicator className="text-green-700 dark:text-green-400">
 			<Icon type="CheckIcon" />
 		</RadixCheckbox.Indicator>
 	</RadixCheckbox.Root>
