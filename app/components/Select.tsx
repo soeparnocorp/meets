@@ -36,20 +36,20 @@ export const Select = forwardRef<
 						<span className="whitespace-nowrap overflow-hidden text-ellipsis">
 							<RadixSelect.Value placeholder={placeholder}></RadixSelect.Value>
 						</span>
-						<RadixSelect.Icon className="text-orange-400">
+						<RadixSelect.Icon className="text-green-400">
 							<Icon type="ChevronDownIcon" />
 						</RadixSelect.Icon>
 					</RadixSelect.Trigger>
 				</Tooltip>
 				<RadixSelect.Portal>
 					<RadixSelect.Content className="overflow-hidden bg-zinc-50 dark:bg-zinc-700 shadow-xl rounded">
-						<RadixSelect.ScrollUpButton className="SelectScrollButton flex items-center justify-center h-6 bg-white text-orange-400 cursor-default">
+						<RadixSelect.ScrollUpButton className="SelectScrollButton flex items-center justify-center h-6 bg-white text-green-400 cursor-default">
 							<Icon type="ChevronUpIcon" />
 						</RadixSelect.ScrollUpButton>
 						<RadixSelect.Viewport className="py-4">
 							{children}
 						</RadixSelect.Viewport>
-						<RadixSelect.ScrollDownButton className="SelectScrollButton flex items-center justify-center h-6 bg-white text-orange-400 cursor-default">
+						<RadixSelect.ScrollDownButton className="SelectScrollButton flex items-center justify-center h-6 bg-white text-green-400 cursor-default">
 							<Icon type="ChevronDownIcon" />
 						</RadixSelect.ScrollDownButton>
 					</RadixSelect.Content>
