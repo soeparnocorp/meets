@@ -6,8 +6,8 @@ import { cn } from '~/utils/style'
 const displayTypeMap = {
 	primary: [
 		'text-white',
-		'bg-dark-500 hover:bg-dark-600 active:bg-dark-700 active:bg-dark-800',
-		'border-dark-500 hover:border-dark-600 active:border-dark-700 active:border-dark-800',
+		'bg-white-500 hover:bg-white-600 active:bg-white-700 active:bg-white-800',
+		'border-white-500 hover:border-white-600 active:border-white-700 active:border-white-800',
 	],
 	secondary: [
 		'text-zinc-900 dark:text-zinc-100',
