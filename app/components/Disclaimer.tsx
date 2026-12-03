@@ -17,7 +17,7 @@ export const Disclaimer: FC<DisclaimerProps> = ({ className }) => {
 			<a className="underline" href="https://readtalk.web.id/">
 				READTalk Messenger
 			</a>
-			. To build your own WebRTC application using Cloudflare Calls, get started
+			. To build your own WebRTC application using READTalk Meets, get started
 			in the{' '}
 			<a
 				className="underline"
