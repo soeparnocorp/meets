@@ -1,4 +1,4 @@
-# Welcome to Cloudflare Meet
+# Welcome to Meets
 
 (Cloudflare Meet was formerly known as Orange Meets)
 
@@ -7,8 +7,6 @@ Meet is a demo application built using [Cloudflare Realtime SFU](https://develop
 Simpler examples can be found [here](https://github.com/cloudflare/realtime-examples).
 
 [Try the demo here!](https://demo.orange.cloudflare.dev)
-
-![A screenshot showing a room in Meet](orange-meets.png)
 
 ## Architecture Diagram
 
